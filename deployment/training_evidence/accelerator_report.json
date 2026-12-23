@@ -1,0 +1,32 @@
+{
+  "gpu_visible": true,
+  "gpu_description": "Tesla T4, 15360 MiB, 580.82.07",
+  "xgboost": "cuda",
+  "catboost": "cuda",
+  "autoencoder": "cpu",
+  "notes": [
+    "CuPy: RuntimeError: CuPy failed to load libnvrtc.so.12: OSError: libnvrtc.so.12: cannot open shared object file: No such file or directory"
+  ],
+  "cpu_parallel_workers": 2,
+  "actual_candidate_devices": {
+    "dummy": "cpu",
+    "logistic_l2": "cpu",
+    "logistic_transformed": "cpu",
+    "logistic_spline": "cpu",
+    "autoencoder": "cpu",
+    "logistic_l1": "cpu",
+    "selected_features": "cpu",
+    "pca_logistic": "cpu",
+    "factor_analysis": "cpu",
+    "truncated_svd": "cpu",
+    "supervised_lda": "cpu",
+    "nonlinear_nystroem": "cpu",
+    "decision_tree": "cpu",
+    "random_forest": "cpu",
+    "gradient_boosting": "cpu",
+    "adaboost": "cpu",
+    "extra_trees": "cpu",
+    "xgboost": "cuda",
+    "catboost": "cuda"
+  }
+}
